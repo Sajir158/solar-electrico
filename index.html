@@ -1,1 +1,215 @@
 
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Solar & Eléctrico</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #101010;
+    color: white;
+    text-align: center;
+}
+
+.contenedor {
+    max-width: 480px;
+    margin: auto;
+    padding: 35px 20px;
+}
+
+.logo {
+    width: 190px;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-size: 30px;
+    margin: 10px 0;
+    font-weight: 900;
+}
+
+.naranja {
+    color: #ff8500;
+}
+
+.eslogan {
+    color: #bcbcbc;
+    font-size: 16px;
+}
+
+.linea {
+    height: 3px;
+    background: #ff8500;
+    border: none;
+    margin: 28px 0;
+}
+
+.servicios {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+
+.servicio {
+    background: #1c1c1c;
+    padding: 20px 5px;
+    border-radius: 12px;
+    border: 1px solid #333;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.icono {
+    display: block;
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+h2 {
+    margin-top: 35px;
+    font-size: 23px;
+}
+
+.descripcion {
+    color: #bcbcbc;
+    font-size: 14px;
+}
+
+.boton {
+    display: block;
+    background: #ff8500;
+    color: #101010;
+    text-decoration: none;
+    padding: 18px;
+    margin: 15px 0;
+    border-radius: 10px;
+    font-size: 21px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.boton:hover {
+    background: #ffac42;
+    transform: scale(1.02);
+}
+
+.boton small {
+    display: block;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+footer {
+    color: #999;
+    font-size: 13px;
+    margin-top: 35px;
+}
+</style>
+</head>
+
+<body>
+
+<main class="contenedor">
+
+<svg class="logo" viewBox="0 0 200 145"
+     xmlns="http://www.w3.org/2000/svg">
+
+    <circle cx="145" cy="37" r="25"
+            fill="#ff8500"/>
+
+    <g stroke="#ff8500" stroke-width="5">
+        <path d="M145 2V10 M180 37H195
+                 M170 12L181 2 M170 62L182 74
+                 M120 12L110 2"/>
+    </g>
+
+    <path d="M12 95L75 35L142 95"
+          fill="none" stroke="white"
+          stroke-width="12"/>
+
+    <g fill="white">
+        <path d="M85 35L130 35L185 85L140 85Z"/>
+        <rect x="52" y="85" width="13" height="13"/>
+        <rect x="70" y="85" width="13" height="13"/>
+        <rect x="52" y="103" width="13" height="13"/>
+        <rect x="70" y="103" width="13" height="13"/>
+    </g>
+
+    <g stroke="#101010" stroke-width="4">
+        <path d="M100 35L155 85
+                 M115 35L170 85
+                 M103 52H150
+                 M122 69H169"/>
+    </g>
+
+    <path d="M105 75L85 108H105L95 140
+             L140 94H116L130 75Z"
+          fill="#ff8500"/>
+
+</svg>
+
+<h1>SOLAR &amp; <span class="naranja">ELÉCTRICO</span></h1>
+
+<p class="eslogan">Tu energía, nuestra especialidad.</p>
+
+<hr class="linea">
+
+<section class="servicios">
+
+    <div class="servicio">
+        <span class="icono">☀️</span>
+        Paneles<br>Solares
+    </div>
+
+    <div class="servicio">
+        <span class="icono">🔋</span>
+        Baterías<br>de Respaldo
+    </div>
+
+    <div class="servicio">
+        <span class="icono">⚡</span>
+        Instalaciones<br>Eléctricas
+    </div>
+
+</section>
+
+<h2>¡Solicita tu cotización!</h2>
+
+<p class="descripcion">
+    Contáctanos directamente por WhatsApp.
+</p>
+
+<a class="boton"
+href="https://wa.me/526562240611?text=Hola%2C%20me%20interesa%20solicitar%20una%20cotizaci%C3%B3n."
+target="_blank" rel="noopener noreferrer">
+    <small>CONTACTO 1 · WHATSAPP</small>
+    656 224 0611
+</a>
+
+<a class="boton"
+href="https://wa.me/526568413989?text=Hola%2C%20me%20interesa%20solicitar%20una%20cotizaci%C3%B3n."
+target="_blank" rel="noopener noreferrer">
+    <small>CONTACTO 2 · WHATSAPP</small>
+    656 841 3989
+</a>
+
+<hr class="linea">
+
+<footer>
+    Ciudad Juárez, Chihuahua, México
+    <br><br>
+    SOLAR &amp; ELÉCTRICO
+</footer>
+
+</main>
+
+</body>
+</html>
