@@ -59,18 +59,45 @@ h1 {
 }
 
 .servicio {
+    display: block;
     background: #1c1c1c;
     padding: 20px 5px;
     border-radius: 12px;
     border: 1px solid #333;
     font-size: 13px;
     font-weight: bold;
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.servicio:hover {
+    border-color: #ff8500;
+    background: #252525;
+    transform: translateY(-5px);
+    box-shadow: 0 4px 15px rgba(255, 133, 0, 0.15);
+}
+
+.servicio:focus-visible {
+    outline: 2px solid #ff8500;
+    outline-offset: 3px;
+}
+
+.servicio:active {
+    transform: scale(0.96);
 }
 
 .icono {
     display: block;
     font-size: 34px;
     margin-bottom: 12px;
+}
+
+.portafolio-texto {
+    color: #bcbcbc;
+    font-size: 13px;
+    margin-top: 15px;
 }
 
 h2 {
@@ -164,22 +191,26 @@ footer {
 
 <section class="servicios">
 
-    <div class="servicio">
+    <a href="paneles.html" class="servicio">
         <span class="icono">☀️</span>
         Paneles<br>Solares
-    </div>
+    </a>
 
-    <div class="servicio">
+    <a href="baterias.html" class="servicio">
         <span class="icono">🔋</span>
         Baterías<br>de Respaldo
-    </div>
+    </a>
 
-    <div class="servicio">
+    <a href="electrico.html" class="servicio">
         <span class="icono">⚡</span>
         Instalaciones<br>Eléctricas
-    </div>
+    </a>
 
 </section>
+
+<p class="portafolio-texto">
+    Conoce nuestros proyectos seleccionando un servicio.
+</p>
 
 <h2>¡Solicita tu cotización!</h2>
 
