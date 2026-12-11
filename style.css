@@ -1,1 +1,341 @@
 
+/* ===================================
+   SOLAR & ELÉCTRICO
+   Estilos generales del portafolio
+=================================== */
+
+:root {
+    --fondo: #101010;
+    --tarjeta: #1c1c1c;
+    --naranja: #ff8500;
+    --blanco: #ffffff;
+    --gris: #bcbcbc;
+    --borde: #333333;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--fondo);
+    color: var(--blanco);
+}
+
+/* CONTENEDOR PRINCIPAL */
+
+.contenedor {
+    max-width: 1100px;
+    margin: auto;
+    padding: 25px 20px;
+}
+
+/* ENCABEZADO */
+
+.encabezado {
+    text-align: center;
+    padding: 25px 0;
+}
+
+.logo {
+    width: 150px;
+    max-width: 100%;
+}
+
+h1 {
+    font-size: 32px;
+    font-weight: 900;
+    margin: 15px 0;
+}
+
+h2 {
+    font-size: 24px;
+    margin: 15px 0;
+}
+
+h3 {
+    font-size: 19px;
+    margin: 10px 0;
+}
+
+.naranja {
+    color: var(--naranja);
+}
+
+.eslogan,
+.descripcion {
+    color: var(--gris);
+    line-height: 1.6;
+}
+
+.linea {
+    height: 3px;
+    background: var(--naranja);
+    border: none;
+    margin: 25px 0;
+}
+
+/* BOTÓN REGRESAR */
+
+.regresar {
+    display: inline-block;
+    color: var(--naranja);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 12px 18px;
+    border: 1px solid var(--naranja);
+    border-radius: 8px;
+    transition: 0.2s;
+}
+
+.regresar:hover {
+    background: var(--naranja);
+    color: var(--fondo);
+}
+
+/* PORTAFOLIO DE PROYECTOS */
+
+.proyectos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin: 30px 0;
+}
+
+.proyecto {
+    background: var(--tarjeta);
+    border: 1px solid var(--borde);
+    border-radius: 14px;
+    overflow: hidden;
+    transition: 0.25s ease;
+}
+
+.proyecto:hover {
+    border-color: var(--naranja);
+    box-shadow: 0 5px 20px rgba(255, 133, 0, 0.12);
+}
+
+.proyecto-info {
+    padding: 20px;
+}
+
+.proyecto-info h2 {
+    color: var(--naranja);
+}
+
+.proyecto-info p {
+    color: var(--gris);
+    line-height: 1.6;
+}
+
+/* GALERÍA DE FOTOGRAFÍAS */
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    padding: 12px;
+}
+
+.galeria img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 8px;
+    cursor: zoom-in;
+    transition: 0.25s ease;
+}
+
+.galeria img:hover {
+    transform: scale(1.03);
+    filter: brightness(1.1);
+}
+
+.imagen-principal {
+    grid-column: 1 / -1;
+}
+
+/* INFORMACIÓN TÉCNICA */
+
+.datos-proyecto {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.dato {
+    background: var(--fondo);
+    border: 1px solid var(--borde);
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.dato span {
+    display: block;
+    color: var(--gris);
+    font-size: 12px;
+    margin-bottom: 6px;
+}
+
+.dato strong {
+    color: var(--blanco);
+    font-size: 16px;
+}
+
+/* SECCIÓN DE COTIZACIONES */
+
+.cotizacion {
+    text-align: center;
+    background: var(--tarjeta);
+    border: 1px solid var(--borde);
+    border-radius: 14px;
+    padding: 25px;
+    margin-top: 35px;
+}
+
+.boton {
+    display: block;
+    background: var(--naranja);
+    color: var(--fondo);
+    text-decoration: none;
+    padding: 16px;
+    margin: 15px auto;
+    max-width: 440px;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.boton:hover {
+    background: #ffac42;
+    transform: scale(1.02);
+}
+
+.boton small {
+    display: block;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+/* VISOR DE IMÁGENES */
+
+.visor {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.96);
+    z-index: 1000;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.visor.activo {
+    display: flex;
+}
+
+.visor img {
+    max-width: 90%;
+    max-height: 85vh;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.cerrar,
+.anterior,
+.siguiente {
+    position: absolute;
+    background: rgba(0, 0, 0, 0.65);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 30px;
+    cursor: pointer;
+    padding: 10px 15px;
+}
+
+.cerrar {
+    top: 15px;
+    right: 15px;
+}
+
+.anterior {
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.siguiente {
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.cerrar:hover,
+.anterior:hover,
+.siguiente:hover {
+    color: var(--naranja);
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--naranja);
+    outline-offset: 4px;
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+    text-align: center;
+    color: #999;
+    font-size: 13px;
+    padding: 25px 0;
+}
+
+/* ADAPTACIÓN A CELULARES */
+
+@media (max-width: 700px) {
+
+    .contenedor {
+        padding: 20px 15px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    .proyectos {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .proyecto-info {
+        padding: 15px;
+    }
+
+    .galeria {
+        gap: 8px;
+    }
+
+    .visor img {
+        max-width: 100%;
+    }
+
+    .cotizacion {
+        padding: 20px 15px;
+    }
+}
+
