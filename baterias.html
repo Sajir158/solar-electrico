@@ -1,1 +1,231 @@
 
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baterías de Respaldo | Solar & Eléctrico</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<main class="contenedor">
+
+    <a href="index.html" class="regresar">
+        ← Regresar al inicio
+    </a>
+
+    <header class="encabezado">
+
+        <h1>SOLAR &amp; <span class="naranja">ELÉCTRICO</span></h1>
+
+        <p class="eslogan">
+            Tu energía, nuestra especialidad.
+        </p>
+
+        <hr class="linea">
+
+        <h1>🔋 Baterías de <span class="naranja">Respaldo</span></h1>
+
+        <p class="descripcion">
+            Conoce nuestros proyectos de almacenamiento
+            de energía y sistemas de respaldo eléctrico.
+        </p>
+
+    </header>
+
+    <section class="proyectos">
+
+        <!-- PROYECTO 1 -->
+
+        <article class="proyecto">
+
+            <div class="galeria">
+
+                <img class="imagen-principal"
+                     src="imagenes/baterias/proyecto1-1.jpg"
+                     alt="Sistema de respaldo residencial"
+                     loading="lazy">
+
+                <img src="imagenes/baterias/proyecto1-2.jpg"
+                     alt="Banco de baterías"
+                     loading="lazy">
+
+                <img src="imagenes/baterias/proyecto1-3.jpg"
+                     alt="Instalación de inversor"
+                     loading="lazy">
+
+            </div>
+
+            <div class="proyecto-info">
+
+                <h2>Respaldo energético residencial</h2>
+
+                <p>
+                    Sistema de almacenamiento de energía
+                    diseñado para mantener en funcionamiento
+                    equipos esenciales durante interrupciones
+                    del suministro eléctrico.
+                </p>
+
+                <div class="datos-proyecto">
+
+                    <div class="dato">
+                        <span>Capacidad de almacenamiento</span>
+                        <strong>10 kWh</strong>
+                    </div>
+
+                    <div class="dato">
+                        <span>Tecnología</span>
+                        <strong>LiFePO4</strong>
+                    </div>
+
+                    <div class="dato">
+                        <span>Inversor</span>
+                        <strong>Victron Energy</strong>
+                    </div>
+
+                    <div class="dato">
+                        <span>Tipo de sistema</span>
+                        <strong>Respaldo residencial</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </article>
+
+        <!-- PROYECTO 2 -->
+
+        <article class="proyecto">
+
+            <div class="galeria">
+
+                <img class="imagen-principal"
+                     src="imagenes/baterias/proyecto2-1.jpg"
+                     alt="Sistema híbrido de almacenamiento"
+                     loading="lazy">
+
+                <img src="imagenes/baterias/proyecto2-2.jpg"
+                     alt="Baterías de litio"
+                     loading="lazy">
+
+                <img src="imagenes/baterias/proyecto2-3.jpg"
+                     alt="Equipos de control y distribución"
+                     loading="lazy">
+
+            </div>
+
+            <div class="proyecto-info">
+
+                <h2>Sistema híbrido fotovoltaico</h2>
+
+                <p>
+                    Integración de generación solar y
+                    almacenamiento mediante baterías,
+                    permitiendo aprovechar la energía
+                    disponible y respaldar cargas eléctricas.
+                </p>
+
+                <div class="datos-proyecto">
+
+                    <div class="dato">
+                        <span>Capacidad de almacenamiento</span>
+                        <strong>20 kWh</strong>
+                    </div>
+
+                    <div class="dato">
+                        <span>Marca de baterías</span>
+                        <strong>Fortress Power</strong>
+                    </div>
+
+                    <div class="dato">
+                        <span>Inversor</span>
+                        <strong>Victron Energy</strong>
+                    </div>
+
+                    <div class="dato">
+                        <span>Tipo de sistema</span>
+                        <strong>Híbrido</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </article>
+
+    </section>
+
+    <!-- SOLICITUD DE COTIZACIÓN -->
+
+    <section class="cotizacion">
+
+        <h2>¿Quieres protegerte de los apagones?</h2>
+
+        <p class="descripcion">
+            Diseñamos sistemas de respaldo de energía
+            de acuerdo con las necesidades de tu hogar
+            o negocio.
+        </p>
+
+        <a class="boton"
+           href="https://wa.me/526562240611?text=Hola%2C%20me%20interesa%20cotizar%20un%20sistema%20de%20bater%C3%ADas%20de%20respaldo."
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <small>CONTACTO 1 · WHATSAPP</small>
+            656 224 0611
+
+        </a>
+
+        <a class="boton"
+           href="https://wa.me/526568413989?text=Hola%2C%20me%20interesa%20cotizar%20un%20sistema%20de%20bater%C3%ADas%20de%20respaldo."
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <small>CONTACTO 2 · WHATSAPP</small>
+            656 841 3989
+
+        </a>
+
+    </section>
+
+    <hr class="linea">
+
+    <footer>
+        Ciudad Juárez, Chihuahua, México
+        <br><br>
+        SOLAR &amp; ELÉCTRICO
+    </footer>
+
+</main>
+
+<!-- VISOR DE FOTOGRAFÍAS -->
+
+<div class="visor" id="visor"
+     role="dialog"
+     aria-modal="true"
+     aria-label="Visor de fotografías"
+     aria-hidden="true">
+
+    <button class="cerrar" id="cerrar"
+            aria-label="Cerrar">×</button>
+
+    <button class="anterior" id="anterior"
+            aria-label="Fotografía anterior">❮</button>
+
+    <img id="imagen-visor" alt="Fotografía ampliada">
+
+    <button class="siguiente" id="siguiente"
+            aria-label="Fotografía siguiente">❯</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
